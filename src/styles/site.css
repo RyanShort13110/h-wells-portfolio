@@ -119,11 +119,11 @@ h2 em,h1 em { font-weight: 400; font-style: italic; color: #a96765; }
 .portrait-orbit { position: absolute; width: 490px; height: 490px; border-radius: 50%; border: 1px solid rgba(255,255,255,.75); left: -100px; top: 60px; transform: rotate(24deg) scaleX(.55); }
 .visual-label {
     position: absolute;
-    top: 49%;
-    right: -53px;
+    top: 53%;
+    right: -58px;
     transform: rotate(90deg);
     font: 500 16px var(--serif);
-    color: antiquewhite;
+    color: #faebd7;
     letter-spacing: .04em;
 }
 .about-copy h2 { max-width: 610px; }
